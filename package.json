@@ -1,0 +1,43 @@
+{
+  "name": "rag_evaluation_lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "dev": "vite build && tsx watch src/server.ts",
+    "start": "vite build && tsx src/server.ts",
+    "serve": "tsx src/server.ts",
+    "build": "tsc --noEmit && vite build",
+    "test": "tsx --test tests/*.test.ts",
+    "check:db": "tsx scripts/check-db.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "baselines": "LANGSMITH_TRACING=false tsx scripts/baselines.ts",
+    "index": "tsx scripts/index.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "1.5.1",
+    "@langchain/langgraph": "1.7.5",
+    "@langchain/openai": "1.8.5",
+    "express": "5.3.0",
+    "ioredis": "5.11.1",
+    "langsmith": "0.14.0",
+    "lucide-react": "0.468.0",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.2",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "tsx": "4.23.1",
+    "typescript": "5.9.3",
+    "vite": "8.3.8"
+  }
+}
